@@ -11,5 +11,5 @@ def transpose_matrix(a) -> torch.Tensor:
         A transposed torch.Tensor
     """
     a_t = torch.as_tensor(a)
-    return a_t.T# Your code here
+    return a_t.permute(*reversed(range(a_t.ndim)))# Your code here
     pass
